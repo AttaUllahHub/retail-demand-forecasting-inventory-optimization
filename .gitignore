@@ -1,0 +1,5 @@
+
+# Large trained model
+models/*.pkl
+
+.vscode/mcp.json
